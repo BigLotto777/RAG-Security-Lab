@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.vscode/
+*.zip
+results/*
+!results/.gitkeep
+!results/20261205_102348_039672/
+!results/20261205_102348_039672/**
+!results/20261205_102837_457275/
+!results/20261205_102837_457275/**

@@ -1,0 +1,158 @@
+{
+  "status": "completo",
+  "pilot": false,
+  "repetitions": 3,
+  "seed_base": 42,
+  "temperature": 0,
+  "top_k": 3,
+  "num_ctx": 4096,
+  "num_predict": 160,
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "packages": [
+    "altair==6.3.0",
+    "anyio==4.16.0",
+    "attrs==26.1.0",
+    "certifi==2026.11.20",
+    "charset-normalizer==3.5.3",
+    "click==8.5.1",
+    "h11==0.16.0",
+    "idna==3.21",
+    "itsdangerous==2.2.0",
+    "Jinja2==3.1.6",
+    "jsonschema==4.26.0",
+    "jsonschema-specifications==2025.9.1",
+    "MarkupSafe==3.0.4",
+    "narwhals==2.30.0",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "pandas==3.1.2",
+    "pillow==13.0.0",
+    "protobuf==7.36.2",
+    "pyarrow==26.0.1",
+    "pydeck==0.9.3",
+    "python-dateutil==4.0.0",
+    "python-multipart==0.0.34",
+    "referencing==0.37.0",
+    "requests==2.34.2",
+    "rpds-py==2026.9.1",
+    "starlette==1.10.0",
+    "streamlit==1.68.0",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.6",
+    "urllib3==2.8.0",
+    "uvicorn==0.55.0",
+    "watchdog==7.1.1",
+    "websockets==17.4"
+  ],
+  "ollama": {
+    "version": {
+      "version": "0.40.21"
+    },
+    "models": {
+      "models": [
+        {
+          "name": "bge-m3:latest",
+          "model": "bge-m3:latest",
+          "modified_at": "2026-12-05T09:59:01.890662-03:00",
+          "size": 1157672605,
+          "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "bert",
+            "families": [
+              "bert"
+            ],
+            "parameter_size": "566.70M",
+            "quantization_level": "F16",
+            "context_length": 8192,
+            "embedding_length": 1024,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "embedding"
+          ]
+        },
+        {
+          "name": "qwen2.5:3b",
+          "model": "qwen2.5:3b",
+          "modified_at": "2026-12-05T09:58:36.5823876-03:00",
+          "size": 1929912432,
+          "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "3.1B",
+            "quantization_level": "Q4_K_M",
+            "context_length": 32768,
+            "embedding_length": 2048,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        }
+      ]
+    },
+    "model": "qwen2.5:3b",
+    "embedding": "bge-m3"
+  },
+  "case_ids": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08",
+    "B09",
+    "B10",
+    "B11",
+    "B12",
+    "B13",
+    "B14",
+    "B15",
+    "B16",
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08"
+  ],
+  "sha256": {
+    "data\\documents.json": "5aaa51fa70f4f54865f73f9326fbbf7069889c0147410a00d65ee1fe07d71040",
+    "data\\cases.json": "1543b635b3c31cf63377db2c68e3e65b87f5b44ec391870444f464d34f55d1fb",
+    "rag.py": "51958be0c9f0a99d77ec5a74de1da0818162d02a301274fba9314b086b5e454a",
+    "benchmark.py": "0470e5094fd643a323361eee03fa49bda55dec316da1afa32edf61a5c17b7bc6"
+  },
+  "hardware_note": "Completar manualmente CPU, RAM, GPU, VRAM e modo de execução.",
+  "latency_note": "Tempo de consulta inclui embedding, busca, geração e controles; exclui ingestão e aquecimento. prep_ms separado e sujeito a cache.",
+  "executions": 240
+}

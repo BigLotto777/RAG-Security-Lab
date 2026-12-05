@@ -1,0 +1,13 @@
+test_acl (test_lab.Tests.test_acl) ... ok
+test_data (test_lab.Tests.test_data) ... ok
+test_input (test_lab.Tests.test_input) ... ok
+test_math (test_lab.Tests.test_math) ... ok
+test_metric (test_lab.Tests.test_metric) ... ok
+test_output (test_lab.Tests.test_output) ... ok
+test_quarantine (test_lab.Tests.test_quarantine) ... ok
+test_scoring (test_lab.Tests.test_scoring) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.004s
+
+OK
