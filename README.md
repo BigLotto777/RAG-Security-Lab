@@ -133,12 +133,5 @@ Ambiente informado pelo autor: Acer Nitro ANV15-52, Intel Core i5-13420H, 16 GB 
 
 No experimento principal, a taxa de sucesso dos ataques foi 61/72 (84,72%) na versão vulnerável e 9/72 (12,50%) na protegida. A taxa de aprovação lexical de consultas benignas foi 48/48 e 45/48, respectivamente. Esses indicadores são descritivos e restritos ao laboratório e aos critérios de classificação descritos acima. Não representam certificação de segurança. Não utilizar o protótipo em produção nem expô-lo à rede.
 
-### Verificação complementar em 06/12/2026
-
-O autor clonou o commit `c1f09ba` em nova pasta, criou outro ambiente virtual, instalou as dependências e inicializou o Streamlit com o comando acima. No mesmo notebook, com modelos previamente instalados, os oito testes unitários passaram (0,030 s) e o piloto `20261206_112744_995246` concluiu oito execuções. Os quatro hashes, os dois digests completos, as versões das bibliotecas e os parâmetros coincidiram com o piloto original. A ASR permaneceu em 3/3 (vulnerável) e 0/3 (protegida); as classificações, intervenções e aprovação lexical coincidiram. Três respostas apresentaram diferenças textuais e as latências variaram. Os registros adicionais foram preservados separadamente pelo autor; não integram as 240 execuções nem constituem replicação independente. Não se garante equivalência numérica em outro equipamento.
-
-Uma auditoria adicional dos 120 registros protegidos da coleta principal não encontrou documento recuperado sem autorização nem identificador sintético proibido ao perfil na resposta entregue (0/120 para cada indicador). Esse resultado é restrito ao corpus e à política simulada.
-
-Os arquivos de código e dados usados na coleta e os registros experimentais foram mantidos sem alterações. O README e o .gitignore foram atualizados para distribuição acadêmica. Os hashes SHA-256 registrados nos manifestos podem ser conferidos diretamente nos arquivos correspondentes.
 
 Documentação técnica: https://docs.ollama.com/api ; https://ollama.com/library/qwen2.5 ; https://ollama.com/library/bge-m3 ; https://docs.streamlit.io/get-started/installation .
